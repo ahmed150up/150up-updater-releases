@@ -1,7 +1,7 @@
 {
     "version":  "1.0.0",
-    "notes":  "150UP Updater v1.0.0 — Initial stable release. See RELEASE_NOTES_v1.0.0.md for full changelog.",
-    "pub_date":  "2026-12-30T20:26:58Z",
+    "notes":  "150UP Updater v1.0.0 — Hidden Apps restoration + AI-Native MCP Server, JSON CLI, Live UI Sync \u0026 Accessibility.",
+    "pub_date":  "2026-12-30T20:51:50Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "signature":  "",
