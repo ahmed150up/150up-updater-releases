@@ -1,0 +1,18 @@
+{
+    "releases":  [
+                     {
+                         "tag_name":  "v1.0.0",
+                         "name":  "150UP Updater v1.0.0",
+                         "body":  "Initial stable release of 150UP Updater with silent universal updates, native Windows 11 Fluent 2 UI, real desktop app icons, 8-language RTL support, sound \u0026 notification controls, splash screen, and hardened production build.",
+                         "published_at":  "2026-12-30T20:14:43Z",
+                         "prerelease":  false,
+                         "html_url":  "https://github.com/ahmed150up/150up-updater-releases/releases/tag/v1.0.0",
+                         "asset":  {
+                                       "name":  "150UP-Updater_1.0.0_x64-setup.exe",
+                                       "download_url":  "https://github.com/ahmed150up/150up-updater-releases/releases/download/v1.0.0/150UP-Updater_1.0.0_x64-setup.exe",
+                                       "size_bytes":  2458247,
+                                       "kind":  "nsis"
+                                   }
+                     }
+                 ]
+}
