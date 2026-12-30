@@ -1,0 +1,11 @@
+﻿{
+    "version":  "1.0.0",
+    "notes":  "150UP Updater v1.0.0 — Initial stable release. See RELEASE_NOTES_v1.0.0.md for full changelog.",
+    "pub_date":  "2026-12-30T19:49:36Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "",
+                                             "url":  "https://github.com/ahmed150up/150up-updater-releases/releases/download/v1.0.0/150UP-Updater_1.0.0_x64-setup.exe"
+                                         }
+                  }
+}

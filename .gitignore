@@ -1,0 +1,7 @@
+# Compiled binaries are uploaded as GitHub Release assets, not committed to git.
+dist-v*/
+*.exe
+*.msi
+*.sig
+.DS_Store
+Thumbs.db
