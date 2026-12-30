@@ -1,7 +1,7 @@
 {
     "version":  "1.0.0",
     "notes":  "150UP Updater v1.0.0 — Initial stable release. See RELEASE_NOTES_v1.0.0.md for full changelog.",
-    "pub_date":  "2026-12-30T20:14:43Z",
+    "pub_date":  "2026-12-30T20:26:58Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "signature":  "",

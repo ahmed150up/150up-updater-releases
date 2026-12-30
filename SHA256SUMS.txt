@@ -1,2 +1,2 @@
-bb4a248d4c369b31367e77adaff11c8938c6d5e31f2a23e297dc7e15e0100eec  150UP-Updater_1.0.0_x64-setup.exe
-b0effad6359d43b5e4ea86bc8c08ccdc5f62f1d3d380504a7d027056ee9e9944  150UP-Updater_1.0.0_x64-portable.exe
+127805a5f87e2021a648204b197e7bbead98a7df4e992a173d11ee7b28a5f9d3  150UP-Updater_1.0.0_x64-setup.exe
+c4d5bd642a361e2bbacc877037e92bd422ebb2f0e13cf40b3132d54e47ae2393  150UP-Updater_1.0.0_x64-portable.exe
