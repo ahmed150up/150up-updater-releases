@@ -1,18 +1,18 @@
 {
-    "releases":  [
-                     {
-                         "tag_name":  "v1.0.0",
-                         "name":  "150UP Updater v1.0.0",
-                         "body":  "Initial stable release with Hidden/Ignored Apps restoration, Undo toast, built-in MCP server (stdio + localhost HTTP/SSE), headless JSON CLI, real-time AI UI sync, native Windows 11 Fluent 2 UI, 8-language RTL support, and hardened production build.",
-                         "published_at":  "2026-12-30T20:51:50Z",
-                         "prerelease":  false,
-                         "html_url":  "https://github.com/ahmed150up/150up-updater-releases/releases/tag/v1.0.0",
-                         "asset":  {
-                                       "name":  "150UP-Updater_1.0.0_x64-setup.exe",
-                                       "download_url":  "https://github.com/ahmed150up/150up-updater-releases/releases/download/v1.0.0/150UP-Updater_1.0.0_x64-setup.exe",
-                                       "size_bytes":  2551940,
-                                       "kind":  "nsis"
-                                   }
-                     }
-                 ]
+  "releases": [
+    {
+      "tag_name": "v1.0.0",
+      "name": "150UP Updater v1.0.0",
+      "body": "Stable v1.0.0 release with One-Click AI client auto-connect (Claude Desktop, Cursor, Windsurf), managed Remote HTTPS MCP bridge, native Windows Toast notifications attributed to 150UP Updater, Hidden/Ignored Apps restoration with Undo toast, refined 4px/8px Fluent 2 UI spacing & animations, complete PE VersionInfo metadata, 8-language RTL support, and hardened production build.",
+      "published_at": "2026-12-31T22:35:21Z",
+      "prerelease": false,
+      "html_url": "https://github.com/ahmed150up/150up-updater-releases/releases/tag/v1.0.0",
+      "asset": {
+        "name": "150UP-Updater_1.0.0_x64-setup.exe",
+        "download_url": "https://github.com/ahmed150up/150up-updater-releases/releases/download/v1.0.0/150UP-Updater_1.0.0_x64-setup.exe",
+        "size_bytes": 2600024,
+        "kind": "nsis"
+      }
+    }
+  ]
 }

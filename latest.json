@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.0",
-    "notes":  "150UP Updater v1.0.0 — Hidden Apps restoration + AI-Native MCP Server, JSON CLI, Live UI Sync \u0026 Accessibility.",
-    "pub_date":  "2026-12-30T20:51:50Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "",
-                                             "url":  "https://github.com/ahmed150up/150up-updater-releases/releases/download/v1.0.0/150UP-Updater_1.0.0_x64-setup.exe"
-                                         }
-                  }
+  "version": "1.0.0",
+  "notes": "150UP Updater v1.0.0 — One-Click AI & MCP Auto-Connect (Claude Desktop, Cursor, Windsurf), Remote HTTPS Bridge, Native Windows Toast notifications, Hidden Apps restoration, Fluent 2 UI polish, and complete PE VersionInfo metadata.",
+  "pub_date": "2026-12-31T22:35:21Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "",
+      "url": "https://github.com/ahmed150up/150up-updater-releases/releases/download/v1.0.0/150UP-Updater_1.0.0_x64-setup.exe"
+    }
+  }
 }
